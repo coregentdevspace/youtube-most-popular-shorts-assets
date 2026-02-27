@@ -1,0 +1,25 @@
+{
+  "categories": [
+    "19"
+  ],
+  "debug": false,
+  "dedupeByVideoId": true,
+  "includeRawApiResponses": false,
+  "orderBy": "date",
+  "regions": [
+    "US"
+  ],
+  "timeWindowDays": 7,
+  "maxResultsPerPage": 50,
+  "maxPages": 2,
+  "shortsMaxDurationSeconds": 60,
+  "shortsDetectionMode": "duration_plus_text",
+  "shortsTextSignals": [
+    "#shorts",
+    "shorts"
+  ],
+  "minShortsConfidence": 0.5,
+  "requestTimeoutSecs": 30,
+  "maxRetries": 3,
+  "minDelayMs": 0
+}

@@ -1,0 +1,23 @@
+{
+  "debug": false,
+  "dedupeByVideoId": true,
+  "includeRawApiResponses": false,
+  "regions": [
+    "US"
+  ],
+  "categories": [],
+  "timeWindowDays": 7,
+  "orderBy": "viewCount",
+  "maxResultsPerPage": 50,
+  "maxPages": 2,
+  "shortsMaxDurationSeconds": 60,
+  "shortsDetectionMode": "duration_plus_text",
+  "shortsTextSignals": [
+    "#shorts",
+    "shorts"
+  ],
+  "minShortsConfidence": 0.5,
+  "requestTimeoutSecs": 30,
+  "maxRetries": 3,
+  "minDelayMs": 0
+}

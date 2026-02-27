@@ -1,0 +1,55 @@
+{
+  "rank": 1,
+  "retrievedAt": "2026-02-27T03:27:12.448Z",
+  "regionCode": "US",
+  "videoCategoryId": "24",
+  "videoCategoryTitle": "Entertainment",
+  "videoId": "oFWQhXdGn2o",
+  "url": "https://www.youtube.com/watch?v=oFWQhXdGn2o",
+  "title": "I want Rumi 😅Roblox Brookhaven Funny Meme #roblox #funny #shorts",
+  "description": "",
+  "publishedAt": "2026-02-20T23:01:06Z",
+  "channelId": "UCfF7GECIz-rj74KMh9S4ilg",
+  "channelTitle": "MiAnimation🎬 ",
+  "duration": "PT22S",
+  "durationSeconds": 22,
+  "thumbnails": {
+    "default": {
+      "url": "https://i.ytimg.com/vi/oFWQhXdGn2o/default.jpg",
+      "width": 120,
+      "height": 90
+    },
+    "medium": {
+      "url": "https://i.ytimg.com/vi/oFWQhXdGn2o/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+    },
+    "high": {
+      "url": "https://i.ytimg.com/vi/oFWQhXdGn2o/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+    },
+    "standard": {
+      "url": "https://i.ytimg.com/vi/oFWQhXdGn2o/sddefault.jpg",
+      "width": 640,
+      "height": 480
+    },
+    "maxres": {
+      "url": "https://i.ytimg.com/vi/oFWQhXdGn2o/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "statistics": {
+    "viewCount": 46242891,
+    "likeCount": 361345,
+    "commentCount": 1326
+  },
+  "isShortsCandidate": true,
+  "shortsSignals": [
+    "duration<=60",
+    "text:#shorts",
+    "text:shorts"
+  ],
+  "shortsConfidence": 1
+}
